@@ -96,9 +96,3 @@ Evaluate:
 ```bash
 python -m wearable_gait.evaluate --results reports/results
 ```
-
-## Resume Bullets
-
-- Built an end-to-end wearable sensor analytics pipeline over 1.8M rows of 50 Hz IMU + plantar-pressure time-series data, generating 35,696 sliding windows across 30 subjects.
-- Processed 22 wearable sensor channels using filtering, smoothing, sliding-window segmentation, FFT-based feature extraction, and subject-wise train/validation/test splits.
-- Trained Logistic Regression, Random Forest, and PyTorch 1D-CNN models for movement classification; Random Forest achieved 66.4% accuracy and 0.485 macro F1 under subject-wise evaluation.
