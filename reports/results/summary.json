@@ -1,0 +1,27 @@
+{
+  "best_baseline": "random_forest",
+  "best_model_overall": "random_forest",
+  "dataset": {
+    "n_rows": 1800000,
+    "n_subjects": 30,
+    "n_windows": 35696,
+    "sampling_rate_hz": 50,
+    "sensor_channels": 22,
+    "window_size": 100,
+    "step_size": 50
+  },
+  "models": {
+    "cnn_1d": {
+      "accuracy": 0.29187675070028013,
+      "macro_f1": 0.2304584901835863
+    },
+    "logistic_regression": {
+      "accuracy": 0.5205882352941177,
+      "macro_f1": 0.3781244084283482
+    },
+    "random_forest": {
+      "accuracy": 0.6635854341736694,
+      "macro_f1": 0.4851288167028959
+    }
+  }
+}
